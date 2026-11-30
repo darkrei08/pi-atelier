@@ -1,6 +1,6 @@
 # Draft PR: workflows sidebar tab
 
-Status: local draft only. No push, no real PR, no release version change.
+Status: opened as PR [#1](https://github.com/darkrei08/pi-atelier/pull/1). Pushed to `origin/feat/unified-ui-port`; no tag or release version change.
 
 ## Problem
 
@@ -48,5 +48,5 @@ Manual TODO for a maintainer with a real terminal:
 ## Scope limits
 
 - No real Herdr session was started.
-- No push, real PR, tag or release was created.
+- PR #1 was opened at https://github.com/darkrei08/pi-atelier/pull/1; no tag, npm publish, or release was created.
 - `wayfinder` is defined in `.agents/skills/wayfinder/SKILL.md`; `leader master orchestrator` and `finish herdr` are not defined in this repo.
