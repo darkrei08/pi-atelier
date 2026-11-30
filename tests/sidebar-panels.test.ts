@@ -2,6 +2,8 @@ import { disposeAfterTest } from "./helpers/cleanup.js";
 import { describe, expect, it, vi } from "vitest";
 import { eventTransport } from "./helpers/events.js";
 import {
+	BUILTIN_SIDEBAR_PANEL_IDS,
+	DEFAULT_SIDEBAR_PANEL_LAYOUT,
 	createSidebarPanelRegistry,
 	isSidebarPanelContributionId,
 	isSidebarPanelId,
@@ -35,6 +37,14 @@ const removal = (source: string, revision: number, id: string) => ({
 });
 
 describe("sidebar contribution protocol", () => {
+	it("keeps the built-in workflows panel visible by default", () => {
+		expect(BUILTIN_SIDEBAR_PANEL_IDS).toContain("workflows");
+		expect(DEFAULT_SIDEBAR_PANEL_LAYOUT.find((entry) => entry.id === "workflows")).toEqual({
+			id: "workflows",
+			visible: true,
+		});
+	});
+
 	it("retains valid progress and ignores invalid progress without losing rows", () => {
 		const registry = disposeAfterTest(createSidebarPanelRegistry());
 		const values = [0, 0.44, 1, -0.01, 1.01, NaN, Infinity, -Infinity, "0.5", null, true, undefined];

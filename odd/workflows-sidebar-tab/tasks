@@ -1,0 +1,7 @@
+# Workflows sidebar tab - mirrored tasks
+
+Source: `odd/tasks/workflows-sidebar-tab.md`
+
+- T1 S1 done: verified existing right-side `workflows` panel and PiWorkflow event wiring.
+- T2 S2 done: documented ephemeral Pi verification command; no real Herdr session started.
+- T3 S3 done: local PR draft only; no push or real PR.
