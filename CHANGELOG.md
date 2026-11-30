@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Show completed activity with a ✓ marker, add an optional session ID segment, and display active PiWorkflow runs in the WORKFLOWS sidebar panel.
+- Add non-TUI coverage confirming the WORKFLOWS sidebar panel is built in and visible by default.
 
 ## 0.17.0 — 2026-10-29
 
